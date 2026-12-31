@@ -56,7 +56,7 @@ curl -X POST http://localhost:8080/wallets/fund \
   -d '{"from_wallet_id":"<SENDER_UUID>","to_wallet_id":"<RECEIVER_UUID>","amount":150000}'
 ```
 ### Live API Deployment
-**Base URL:** `https://payflow-api-366r.onrender.com` *(Hosted on Render + Neon Serverless Postgres. Allow ~30s for cold-start wake-up on the first request)*
+**Base URL:** `https://payflow-api-366r.onrender.com` (Hosted on Render + Neon Serverless Postgres. Allow ~30s for cold-start wake-up on the first request)
 
 **Quick test:**
 ```bash
