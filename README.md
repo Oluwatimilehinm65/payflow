@@ -60,7 +60,7 @@ curl -X POST http://localhost:8080/wallets/fund \
 
 **Quick test:**
 ```bash
-curl https://onrender.com
+curl https://payflow-api-366r.onrender.com
 ```
 
 
